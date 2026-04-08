@@ -12,7 +12,9 @@
 -check this by running  cmd 'git remote -v' shows a remote destination .
 
 ## steps to make and commit a new version of your project
-'git add.' - add all files in this directory to a new project version. ** This does not commit ,it just stages changes ,these changes can still be over written**
-2. 'git commit' 
+1.'git add .' - add all files in this directory to a new project version. ** This does not commit ,it just stages changes ,these changes can still be over written**
+2. 'git commit -m "commit message"'  - this cmd commit with a message 
+## Step to push to github.com
+1. 'git push origin -u master' - this cmd pushes comment to github
 ## Vocab:
 - 'commit' - to save a version, you can commit locally,push commit to git hub.
